@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLACEHOLDER: troque pelo domínio real do site
+Sitemap: https://www.clinicayasmimhsu.com.br/sitemap.xml
