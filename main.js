@@ -6,13 +6,11 @@ const SITE_CONFIG = {
   // Formato internacional, só dígitos.
   whatsappNumber: '5521974647634',
   whatsappMessage: 'Olá! Gostaria de agendar uma avaliação.',
-  instagram: 'https://www.instagram.com/clinicayasmimhsu',
-  facebook: 'https://www.facebook.com/clinicayasmimhsu',
 };
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// ========= Links de WhatsApp e redes sociais =========
+// ========= Links de WhatsApp =========
 const waLink = (text = SITE_CONFIG.whatsappMessage) =>
   `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
 
@@ -20,10 +18,6 @@ document.querySelectorAll('[data-whatsapp]').forEach((a) => {
   a.href = waLink();
   a.target = '_blank';
   a.rel = 'noopener';
-});
-document.querySelectorAll('[data-social]').forEach((a) => {
-  const url = SITE_CONFIG[a.dataset.social];
-  if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
 });
 
 // ========= Header Scroll Effect =========
