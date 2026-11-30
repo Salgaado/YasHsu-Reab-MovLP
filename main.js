@@ -1,10 +1,10 @@
 // =====================================================================
-// CONFIGURAÇÃO DO SITE — edite apenas aqui para atualizar o site todo.
-// PLACEHOLDER: troque pelos dados reais da clínica.
+// CONFIGURAÇÃO DOS LINKS DE CONTATO.
+// Ao mudar o WhatsApp, atualize também o contato e o JSON-LD em index.html.
 // =====================================================================
 const SITE_CONFIG = {
-  // Formato internacional, só dígitos (ex: 5511999999999)
-  whatsappNumber: '5511999999999',
+  // Formato internacional, só dígitos.
+  whatsappNumber: '5521974647634',
   whatsappMessage: 'Olá! Gostaria de agendar uma avaliação.',
   instagram: 'https://www.instagram.com/clinicayasmimhsu',
   facebook: 'https://www.facebook.com/clinicayasmimhsu',
@@ -325,6 +325,7 @@ if (teamModal) {
     const data = TEAM[key];
     if (!data) return;
     lastFocused = trigger;
+    teamModal.dataset.profile = key;
     fill(data);
     teamModal.hidden = false;
     document.body.classList.add('modal-open');

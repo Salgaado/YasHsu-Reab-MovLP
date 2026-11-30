@@ -14,6 +14,5 @@ Edite `index.html`, `style.css`, `main.js` e `public/` e gere o artefato novamen
 
 ## Antes da publicação
 
-- Confirme o número comercial a usar no WhatsApp. A configuração atual usa um número de exemplo.
 - Confirme o endereço público antes de revisar o canonical, o compartilhamento social e o sitemap. O endereço da clínica presente no código foi preservado.
 - A prévia desta migração cobre a landing page da `main`. Os rascunhos locais de `/links/` continuam no checkout de origem.
